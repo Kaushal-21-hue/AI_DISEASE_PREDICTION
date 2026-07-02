@@ -1,0 +1,347 @@
+.assistantRoot {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 9999;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.assistantFab {
+    width: 56px;
+    height: 56px;
+    border-radius: 999px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .15s ease, background .15s ease;
+}
+
+.assistantFab:hover {
+    transform: translateY(-2px);
+    background: #1d4ed8;
+}
+
+.assistantFab:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.assistantFabIcon {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.assistantPanel {
+    width: min(380px, 90vw);
+    height: min(580px, 80vh);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, .9));
+    border: 1px solid rgba(37, 99, 235, .18);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .2);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    bottom: 68px;
+}
+
+.assistantHeader {
+    padding: 14px 14px;
+    border-bottom: 1px solid rgba(15, 23, 42, .08);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.assistantHeaderLeft {
+    min-width: 0;
+}
+
+.assistantTitle {
+    font-weight: 800;
+    color: #0f172a;
+    font-size: 16px;
+}
+
+.assistantSub {
+    color: #475569;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.assistantHeaderRight {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.assistantIconBtn {
+    border: 1px solid rgba(15, 23, 42, .12);
+    background: rgba(255, 255, 255, .7);
+    border-radius: 10px;
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.assistantIconBtn:hover {
+    background: rgba(255, 255, 255, .95);
+}
+
+.assistantIconBtn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.assistantQuickRow {
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(15, 23, 42, .06);
+}
+
+.assistantQuickLabel {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.assistantQuickChips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.assistantChip {
+    border: 1px solid rgba(37, 99, 235, .25);
+    background: rgba(37, 99, 235, .08);
+    color: #1d4ed8;
+    border-radius: 999px;
+    padding: 8px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: transform .12s ease, background .12s ease;
+}
+
+.assistantChip:hover {
+    transform: translateY(-1px);
+    background: rgba(37, 99, 235, .14);
+}
+
+.assistantMessages {
+    flex: 1;
+    overflow: auto;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.assistantEmpty {
+    padding: 18px 10px;
+    text-align: center;
+    color: #64748b;
+}
+
+.assistantEmptyTitle {
+    font-weight: 800;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.assistantEmptyText {
+    font-size: 12px;
+}
+
+.assistantMsg {
+    display: flex;
+}
+
+.assistantMsgUser {
+    justify-content: flex-end;
+}
+
+.assistantMsgBot {
+    justify-content: flex-start;
+}
+
+.assistantBubble {
+    max-width: 85%;
+    white-space: pre-wrap;
+    word-break: break-word;
+    padding: 10px 12px;
+    border-radius: 14px;
+    font-size: 13px;
+    line-height: 1.35;
+    border: 1px solid rgba(15, 23, 42, .08);
+}
+
+.assistantMsgUser .assistantBubble {
+    background: #2563eb;
+    color: #fff;
+    border-color: rgba(37, 99, 235, .35);
+    border-top-right-radius: 8px;
+}
+
+.assistantMsgBot .assistantBubble {
+    background: rgba(255, 255, 255, .95);
+    color: #0f172a;
+    border-top-left-radius: 8px;
+}
+
+.assistantTypingWrap {
+    justify-content: flex-start;
+}
+
+.assistantTyping {
+    background: rgba(255, 255, 255, .95);
+    border: 1px solid rgba(15, 23, 42, .08);
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #334155;
+}
+
+.assistantComposer {
+    padding: 12px 14px;
+    border-top: 1px solid rgba(15, 23, 42, .08);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.assistantMicBtn {
+    border: 1px solid rgba(15, 23, 42, .12);
+    background: rgba(255, 255, 255, .8);
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.assistantMicBtn:hover {
+    background: rgba(255, 255, 255, .95);
+}
+
+.assistantMicBtn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.assistantComposer {
+    background: transparent;
+}
+
+.assistantComposer input {
+    flex: 1;
+}
+
+.assistantInput {
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, .14);
+    padding: 0 12px;
+    font-size: 13px;
+    outline: none;
+    background: rgba(255, 255, 255, .9);
+}
+
+.assistantInput:disabled {
+    opacity: .7;
+}
+
+.assistantSendBtn {
+    border: none;
+    background: #0ea5e9;
+    color: #fff;
+    width: 42px;
+    height: 38px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 900;
+}
+
+.assistantSendBtn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.assistantDisclaimer {
+    padding: 10px 14px;
+    border-top: 1px dashed rgba(15, 23, 42, .12);
+    font-size: 11px;
+    color: #64748b;
+    background: rgba(255, 255, 255, .6);
+}
+
+@media (prefers-color-scheme: dark) {
+    .assistantPanel {
+        background: linear-gradient(180deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .96));
+        border-color: rgba(59, 130, 246, .22);
+    }
+
+    .assistantTitle {
+        color: #e2e8f0;
+    }
+
+    .assistantSub {
+        color: #94a3b8;
+    }
+
+    .assistantQuickLabel {
+        color: #94a3b8;
+    }
+
+    .assistantIconBtn {
+        background: rgba(2, 6, 23, .25);
+        border-color: rgba(148, 163, 184, .25);
+    }
+
+    .assistantChip {
+        background: rgba(59, 130, 246, .15);
+        border-color: rgba(59, 130, 246, .25);
+        color: #93c5fd;
+    }
+
+    .assistantMessages {
+        background: transparent;
+    }
+
+    .assistantBubble {
+        border-color: rgba(148, 163, 184, .2);
+    }
+
+    .assistantMsgBot .assistantBubble {
+        background: rgba(2, 6, 23, .55);
+        color: #e5e7eb;
+    }
+
+    .assistantTyping {
+        background: rgba(2, 6, 23, .55);
+        color: #e5e7eb;
+        border-color: rgba(148, 163, 184, .2);
+    }
+
+    .assistantInput {
+        background: rgba(2, 6, 23, .35);
+        border-color: rgba(148, 163, 184, .28);
+        color: #e5e7eb;
+    }
+
+    .assistantDisclaimer {
+        background: rgba(2, 6, 23, .35);
+        color: #94a3b8;
+    }
+}
